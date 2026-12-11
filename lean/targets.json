@@ -9,5 +9,35 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261211-062008-DF1E-TwoStarThirdCumulantSignForcesNonnegativeParameters",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Let $n$ be a positive integer and $E_n$ the edge set of the complete simple graph on $n$ labeled vertices. Write $i\\sim j$ when $i$ and $j$ are distinct edges sharing a vertex. Let $W_n=\\{\\{i,j\\}\\mid i,j\\in E_n,\\ i\\sim j\\}$ and $A_n=\\{0,1\\}^{E_n}$.\n\nTake real parameters $\\alpha=(\\alpha_{ij})_{i,j\\in E_n}$ and $h=(h_i)_{i\\in E_n}$. Each unordered wedge has one coefficient, so $\\alpha_{ij}=\\alpha_{ji}$ whenever $i\\sim j$. Define the generalized two-star Gibbs law on $A_n$ by\n\n$$\nH_{n;\\alpha,h}(x)\n=\\frac{1}{n}\\sum_{\\{i,j\\}\\in W_n}\\alpha_{ij}x_i x_j\n+\\sum_{i\\in E_n} h_i x_i,\\qquad\nZ_{n;\\alpha,h}=\\sum_{y\\in A_n}\\exp H_{n;\\alpha,h}(y),\\qquad\n\\mu_{n;\\alpha,h}(x)=\\frac{\\exp H_{n;\\alpha,h}(x)}{Z_{n;\\alpha,h}}.\n$$\n\nFor $i\\in E_n$, let $X_i(x)=x_i$, and take expectation $\\mathbb E$ under $\\mu_{n;\\alpha,h}$. The third Ursell function is\n\n$$\n\\begin{aligned}\nu_3(i,j,k)\n={}&\\mathbb E[X_iX_jX_k]\n-\\mathbb E[X_i]\\mathbb E[X_jX_k]\n-\\mathbb E[X_j]\\mathbb E[X_iX_k]\\\\\n&-\\mathbb E[X_k]\\mathbb E[X_iX_j]\n+2\\mathbb E[X_i]\\mathbb E[X_j]\\mathbb E[X_k].\n\\end{aligned}\n$$\n\nThe Griffiths–Hurst–Sherman inequality holds when $u_3(i,j,k)\\le 0$ for every triple of edges, including triples with repeated edges. Does the implication\n\n$$\n\\bigl(\\forall i,j,k\\in E_n,\\ u_3(i,j,k)\\le 0\\bigr)\n\\quad\\Longrightarrow\\quad\n\\bigl(\\forall i,j\\in E_n,\\ \\alpha_{ij}\\ge 0\\bigr)\n\\ \\land\\\n\\bigl(\\forall i\\in E_n,\\ h_i\\ge 0\\bigr)\n$$\n\nhold for every positive $n$ and every choice of the real parameter families $\\alpha$ and $h$ described above?",
+          "title": "Are nonnegative parameters necessary for the two-star GHS inequality?",
+          "value": "This question asks what the signs of all third edge cumulants can imply about the individual interaction and field coefficients in the finite two-star Gibbs law."
+        },
+        "zh": {
+          "statement": "设 $n$ 为正整数，$E_n$ 为 $n$ 个带标号顶点构成的完全简单图的边集。若两条不同的边 $i,j$ 共享一个顶点，记 $i\\sim j$。令 $W_n=\\{\\{i,j\\}\\mid i,j\\in E_n,\\ i\\sim j\\}$，并令 $A_n=\\{0,1\\}^{E_n}$。\n\n取实参数族 $\\alpha=(\\alpha_{ij})_{i,j\\in E_n}$ 和 $h=(h_i)_{i\\in E_n}$。每个无序楔形只有一个系数，因此当 $i\\sim j$ 时有 $\\alpha_{ij}=\\alpha_{ji}$。在 $A_n$ 上定义广义二星模型的吉布斯分布\n\n$$\nH_{n;\\alpha,h}(x)\n=\\frac{1}{n}\\sum_{\\{i,j\\}\\in W_n}\\alpha_{ij}x_i x_j\n+\\sum_{i\\in E_n} h_i x_i,\\qquad\nZ_{n;\\alpha,h}=\\sum_{y\\in A_n}\\exp H_{n;\\alpha,h}(y),\\qquad\n\\mu_{n;\\alpha,h}(x)=\\frac{\\exp H_{n;\\alpha,h}(x)}{Z_{n;\\alpha,h}}.\n$$\n\n对 $i\\in E_n$，令 $X_i(x)=x_i$，并用 $\\mathbb E$ 表示对 $\\mu_{n;\\alpha,h}$ 取期望。三阶 Ursell 函数为\n\n$$\n\\begin{aligned}\nu_3(i,j,k)\n={}&\\mathbb E[X_iX_jX_k]\n-\\mathbb E[X_i]\\mathbb E[X_jX_k]\n-\\mathbb E[X_j]\\mathbb E[X_iX_k]\\\\\n&-\\mathbb E[X_k]\\mathbb E[X_iX_j]\n+2\\mathbb E[X_i]\\mathbb E[X_j]\\mathbb E[X_k].\n\\end{aligned}\n$$\n\n若每个边三元组都满足 $u_3(i,j,k)\\le 0$，则称 Griffiths–Hurst–Sherman 不等式成立。三元组允许重复取边。下述蕴含\n\n$$\n\\bigl(\\forall i,j,k\\in E_n,\\ u_3(i,j,k)\\le 0\\bigr)\n\\quad\\Longrightarrow\\quad\n\\bigl(\\forall i,j\\in E_n,\\ \\alpha_{ij}\\ge 0\\bigr)\n\\ \\land\\\n\\bigl(\\forall i\\in E_n,\\ h_i\\ge 0\\bigr)\n$$\n\n是否对每个正整数 $n$ 及上述任取的实参数族 $\\alpha$ 和 $h$ 都成立？",
+          "title": "参数逐项非负是二星模型 GHS 不等式成立的必要条件吗？",
+          "value": "此题考察有限二星模型的吉布斯分布中，所有边的三阶联合累积量的符号对各个相互作用系数和外场系数有何约束。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Alessandra Bianchi",
+          "Francesca Collet",
+          "Elena Magnanini"
+        ],
+        "locator": "Section Three, subsection Two, Remark Three dot Eleven, on arXiv pages ten and eleven, immediately after Theorem Three dot Ten.",
+        "path": "README.md",
+        "prior_credit": "Bianchi, Collet, and Magnanini prove sufficiency in Theorem Three dot Ten and ask about necessity in the following remark. The remark derives the edge marginal bound from the case of three identical edge indices.",
+        "revision": "2ce3bf135fb4a962441f08423da2172e3f79c334",
+        "sha256": "1a0ab5521aeac2ac744cc02858effdfbb8824828249bd7fdc4bd9669fc9a23e7"
+      },
+      "state": "preparing",
+      "target_digest": "ad70f538aeef1b4bbff26078e6c06fa16422d3d3f77bcf323c4b95ec7df70138"
+    }
+  }
 }
