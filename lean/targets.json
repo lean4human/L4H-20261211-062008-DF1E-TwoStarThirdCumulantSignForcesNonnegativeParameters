@@ -24,6 +24,30 @@
           "value": "此题考察有限二星模型的吉布斯分布中，所有边的三阶联合累积量的符号对各个相互作用系数和外场系数有何约束。"
         }
       },
+      "review": {
+        "boundary_cases": "A one-vertex graph has no edge and one configuration. A two-vertex graph has one possible edge and zero wedges. The source sign convention covers even unused edge-pair entries.",
+        "correspondence": {
+          "conclusion": "Every interaction entry indexed by an edge pair and every external field entry is nonnegative, using the authorial definition of the two parameter sign conditions.",
+          "correspondence": "The double ordered sum is normalized by twice the vertex count to recover the unordered wedge sum. The normalized expectation, all five terms of the Ursell formula and the necessity direction agree with the paper and the frozen manuscript.",
+          "definitions": "The increasing endpoint subtype describes complete-graph edges. Distinct neighboring edges form wedges. Boolean configurations, the generalized energy, normalized exponential weights and the third cumulant recover the corresponding paper definitions.",
+          "hypotheses": "The vertex count is positive, coefficients are real and the interaction is symmetric on wedges. The GHS condition ranges over all ordered triples, with repetitions permitted.",
+          "reviewer": "site-review-jSibwWPirmRRqPvwqOlfFsHteunKIeW8mA4skJ4nYlA",
+          "scope": "The source question concerns the generalized two-star Hamiltonian. The closing paragraph of Section Four independently asks about an equivalence between a marginal probability bound and GHS in a general homomorphism-density model.",
+          "source_statement": "Remark Three dot Eleven asks whether the sufficient sign conditions of Theorem Three dot Ten are necessary for the generalized two-star GHS inequality."
+        },
+        "dependencies": "The sole import is Mathlib. The graph and configuration encodings, generalized energy, Gibbs expectation and cumulant are defined in the target.",
+        "domains": "Graph sizes are positive natural numbers. Edges form a finite set, configurations are Boolean assignments to it, and all coefficients and moment values are real.",
+        "evidence": {
+          "audit_sha256": "5cd17969f1df8838a5bdcaa1d17783540eceabc6163c0c20123cb028f31cf79d",
+          "owner_pull_request": 1,
+          "proposal_sha256": "0e39d4c9d82c30bed69449216a4179941207eda68236ccd9445d8bb25a12d49a"
+        },
+        "nonvacuity": "The zero-coefficient choice gives a uniform Gibbs law with all third cumulants zero. Every finite parameter choice has a positive partition function because the empty graph has weight one.",
+        "preparer": "site-publication-2ce3bf135fb4a962441f08423da2172e3f79c334",
+        "reviewer": "site-review-jSibwWPirmRRqPvwqOlfFsHteunKIeW8mA4skJ4nYlA",
+        "source_sha256": "1a0ab5521aeac2ac744cc02858effdfbb8824828249bd7fdc4bd9669fc9a23e7",
+        "target_digest": "ad70f538aeef1b4bbff26078e6c06fa16422d3d3f77bcf323c4b95ec7df70138"
+      },
       "source": {
         "authors": [
           "Alessandra Bianchi",
@@ -36,7 +60,7 @@
         "revision": "2ce3bf135fb4a962441f08423da2172e3f79c334",
         "sha256": "1a0ab5521aeac2ac744cc02858effdfbb8824828249bd7fdc4bd9669fc9a23e7"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "ad70f538aeef1b4bbff26078e6c06fa16422d3d3f77bcf323c4b95ec7df70138"
     }
   }
