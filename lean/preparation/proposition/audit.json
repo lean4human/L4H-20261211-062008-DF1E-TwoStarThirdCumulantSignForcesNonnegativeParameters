@@ -1,0 +1,85 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "At one vertex there are no edges and there is one empty assignment. At two vertices there is one possible edge and no wedges.",
+      "clause": "graph-and-configurations",
+      "conclusion": "The encoding recovers the complete edge set, unordered wedges and binary configuration space in Section Two, subsection One.",
+      "definitions": "Increasing endpoint pairs encode each edge once. The four endpoint equality checks and distinctness define neighboring edges. Boolean assignments encode all simple subgraphs.",
+      "dependencies": "This encoding uses finite vertex labels, products, subtypes, Boolean functions and classical decidability from Mathlib.",
+      "hypotheses": "The vertex count is positive. Distinctness and common incidence are the only conditions on an edge pair forming a wedge.",
+      "nonvacuity": "The configuration space contains the all-false assignment at every size. At three vertices it has three possible edges and three unordered wedges.",
+      "quantifiers": "Every positive natural vertex count is allowed. The edge indices range over unordered pairs of distinct vertices of the complete labeled graph.",
+      "scope_and_credit": "Bianchi, Collet and Magnanini introduce the complete edge set and wedge and binary configuration spaces in Section Two, subsection One.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "For a one-vertex graph both parameter domains are empty. With two vertices the sole diagonal interaction entry is unused in the energy.",
+      "clause": "real-parameter-families",
+      "conclusion": "Both families are available to define the energy and to state the two entrywise sign conditions of the necessity claim.",
+      "definitions": "An unordered wedge has one interaction value. The Lean premise makes the entries for its two ordered representations equal.",
+      "dependencies": "The parameter declarations use real scalars, finite edge indices, and the earlier definition of the wedge relation.",
+      "hypotheses": "The parameter functions have arbitrary real values subject to equality on the two orders of each wedge. Neither sign is fixed in the premise.",
+      "nonvacuity": "Constant real functions satisfy the required symmetry. Different wedges may take independent values and the field coefficients may vary by edge.",
+      "quantifiers": "For each graph size, the interaction family ranges over all real-valued functions on edge pairs and the field family ranges over real-valued functions on edges.",
+      "scope_and_credit": "Section Three introduces both real coefficient families and defines the interaction sign abbreviation using every edge pair.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Both sums vanish at one vertex. At two vertices the wedge sum vanishes and the only possible contribution is the single edge field.",
+      "clause": "hamiltonian",
+      "conclusion": "This expression is the generalized two-star Hamiltonian in Equation Three dot One, including its external field term.",
+      "definitions": "The real indicator is one for a present edge and zero otherwise. The guarded sum visits both orders of each wedge and division by twice the vertex count yields the paper’s unordered sum. The field sum uses the same indicators.",
+      "dependencies": "The energy depends on the preceding edge, wedge and coefficient definitions and on finite sums and real arithmetic in Mathlib.",
+      "hypotheses": "Distinctness and shared endpoints select the summands. Symmetry makes the two orders contribute equally. A positive vertex count makes the denominator nonzero.",
+      "nonvacuity": "Every configuration has a finite real energy. The all-false configuration has zero energy for every choice of parameters.",
+      "quantifiers": "The energy is defined for every binary configuration and every allowed pair of coefficient families at the given graph size.",
+      "scope_and_credit": "Equation Three dot One in the source supplies the generalized finite Hamiltonian, with a separate coefficient for each unordered edge wedge and edge field.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At one vertex the unique configuration has energy zero and weight one, giving partition function one. At every size its weight contributes a positive summand.",
+      "clause": "gibbs-expectation",
+      "conclusion": "The resulting expectation is that of the Gibbs law obtained by using the generalized energy in the finite normalization of Equation Two dot Eight.",
+      "definitions": "Each exponential weight is normalized by the sum of weights. The expectation is the finite sum of weight times observable divided by that normalization.",
+      "dependencies": "The normalization uses the earlier Hamiltonian, the finite configuration space, real exponentiation and finite real sums supplied by Mathlib.",
+      "hypotheses": "Every exponential weight is positive, and the finite configuration space contains the empty graph. These facts give a strictly positive denominator.",
+      "nonvacuity": "The all-false configuration has weight one for every parameter choice, so the finite normalized law is always defined.",
+      "quantifiers": "The partition sum ranges over every Boolean assignment on the current edge set. The expectation is defined for every real-valued observable on that space.",
+      "scope_and_credit": "Section Two gives the Gibbs law and partition function. Section Three explicitly applies that normalization to the generalized energy.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "For three identical indices the idempotent indicators yield the polynomial in the edge marginal recorded in Remark Three dot Eleven. Exactly two indices may also coincide.",
+      "clause": "third-ursell",
+      "conclusion": "The expression agrees term by term with the third joint cumulant shown in Equation Three dot Six.",
+      "definitions": "The triple moment is followed by all three negative marginal times complementary pair moment terms and the positive term of twice the product of the marginals.",
+      "dependencies": "The definitions use the finite Gibbs expectation, the previously defined indicators, and ordinary real addition, multiplication and subtraction.",
+      "hypotheses": "All moments use the same finite Gibbs law and the same real zero-one indicators. Equal edge indices are admissible in each product.",
+      "nonvacuity": "A repeated-index triple exists at two vertices. At three vertices all three indices can be distinct, so both repeated and distinct cases occur.",
+      "quantifiers": "The marginal is taken for every edge, the pair moment for every edge pair, and the third Ursell function for every ordered edge triple.",
+      "scope_and_credit": "The moment and cumulant formulas are those of Equations Three dot Four through Three dot Six in Bianchi, Collet and Magnanini.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At one vertex all edge-indexed statements are vacuous. At two vertices there is one repeated-edge test. The paper’s literal sign convention retains even the unused entries.",
+      "clause": "ghs-necessity",
+      "conclusion": "The implication goes from GHS to both entrywise parameter sign conditions. This is the necessity direction explicitly asked in Remark Three dot Eleven.",
+      "definitions": "The GHS premise is nonpositivity of the third Ursell function for every triple. The conclusion is the conjunction of the two entrywise parameter sign conditions.",
+      "dependencies": "The implication uses the earlier size and parameter quantifiers, finite Gibbs expectation and third joint cumulant. The target imports Mathlib.",
+      "hypotheses": "Wedge symmetry and positive graph size are in scope. The triples may repeat edges and the cumulant inequality includes equality.",
+      "nonvacuity": "With all coefficients zero, the Gibbs law is uniform on Boolean assignments, and all third cumulants vanish, so the premise is attainable.",
+      "quantifiers": "For every positive size and all real families with wedge symmetry, the premise covers all edge triples. The conclusion covers every interaction entry and every external field.",
+      "scope_and_credit": "Theorem Three dot Ten proves sufficiency, and the next remark asks necessity. The separate general exponential random graph conjecture appears at the end of Section Four.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "0e39d4c9d82c30bed69449216a4179941207eda68236ccd9445d8bb25a12d49a",
+  "repository": "lean4human/L4H-20261211-062008-DF1E-TwoStarThirdCumulantSignForcesNonnegativeParameters",
+  "reviewer_operation": "site-review-jSibwWPirmRRqPvwqOlfFsHteunKIeW8mA4skJ4nYlA",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The frozen manuscript and Lean declaration cover the full necessity question in Remark Three dot Eleven of the fixed arXiv version. The sufficiency theorem supplies both sign conditions, and the opening of Section Three explicitly defines the interaction sign condition for all edge pairs. Section Two supplies the graph, wedges and Gibbs normalization, Section Three supplies the generalized energy and the five-term Ursell formula, and Definition Three dot Four quantifies the nonpositivity over every edge triple. The frozen target preserves all these domains, the repeated-index cases and the implication direction. The marginal condition derived in the remark is supporting evidence, while the Section Four equivalence is an independent conjecture.",
+  "source_digest": "1a0ab5521aeac2ac744cc02858effdfbb8824828249bd7fdc4bd9669fc9a23e7",
+  "target_id": "proposition"
+}
